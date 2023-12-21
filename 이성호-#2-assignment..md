@@ -1,18 +1,16 @@
 한국 내의 shape 파일 다운 임의의 shape 파일을 다운을 위해 국가공간정보포털 오픈마켓을 클릭합니다. 그 중 행정구역시군구_경계 대구 자료를 받았습니다.
 ![image](https://github.com/SEONGHOLEE229/LLSSHH/assets/144635863/c20b6336-3c30-4270-ba40-8e53f4d6a797)
+![image](https://github.com/SEONGHOLEE229/LLSSHH/assets/144635863/5661ae37-3b96-48e9-afa3-f8a5e88cbe35)
 
 
 레이어 - 레이어 추가 - 벡터 레이어 추가를 눌러 다운 받은 shp 형식 파일을 열고 레이어 좌표계 설정창을 열어 사용자 정의 좌표 korea 2000 / unified CS 설정합니다. 결과는 다음과 같습니다.
+![image](https://github.com/SEONGHOLEE229/LLSSHH/assets/144635863/bb2b85ac-67db-4869-b9b6-5e08a41764f9)
 
-image
-
-속성 테이블 확인 결과 폰트가 깨지는 것을 확인하고 레이어에서 우클릭 후 속성창 확인 - 데이터 인코딩 란에서 UTF-8을 EUC-KR로 변경 - 이후 속성 테이블 값을 정상적으로 확인하였습니다.
-
-image
 
 결과
 
-image
+![image](https://github.com/SEONGHOLEE229/LLSSHH/assets/144635863/3fced554-259f-4dbb-95c7-7d6d7e200a5a)
+
 
 csv 파일 또는 엑셀 파일 다운
 
