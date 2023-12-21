@@ -16,15 +16,16 @@ csv 파일 또는 엑셀 파일 다운
 
 
 공공데이터포털에서 대구광역시_남구_차상위계층현황_20230731 다운 후 속성 테이블 확인
+![image](https://github.com/SEONGHOLEE229/LLSSHH/assets/144635863/074fb91e-2ff9-4f01-83d6-4157caa2e2ad)
 
 
 
-SGG_NM 과 시군구가 동일한 필드명이므로 조인하면 다음과 같습니다. 위 레이어 shp 파일 속성 조인 클릭 후 + 기호로 들어갑니다.
+조인하면 다음과 같습니다. 위 레이어 shp 파일 속성 조인 클릭 후 + 기호로 들어갑니다.
 
+![image](https://github.com/SEONGHOLEE229/LLSSHH/assets/144635863/ca81b0ec-9f39-4eca-8ac7-857655327454)
 
-
-
-
-조인이 되면 위와 같은 결과가 나옵니다.
 
 지오레퍼런싱 대구 지도 구글 검색, 이미지 파일을 복사하여 지오레퍼런서에서 레스터 파일 불러오기를 합니다. 이미지 파일 위에 gcp를 찍으며 지오레퍼런싱을 합니다. 결과는 다음과 같습니다.
+![image](https://github.com/SEONGHOLEE229/LLSSHH/assets/144635863/024b153f-8b01-4e55-9097-b659c0e6e274)
+![image](https://github.com/SEONGHOLEE229/LLSSHH/assets/144635863/c3c536e5-6778-442f-9261-a3e38b52f70c)
+
